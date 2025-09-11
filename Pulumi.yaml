@@ -1,0 +1,6 @@
+name: use-static-page-component
+description: A minimal TypeScript Pulumi program that uses the custom Static Page component
+runtime:
+  name: nodejs
+
+
